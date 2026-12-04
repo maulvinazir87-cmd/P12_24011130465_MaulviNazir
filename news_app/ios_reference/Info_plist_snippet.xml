@@ -1,0 +1,8 @@
+<!--
+  Jika memakai Mac untuk build iOS, tambahkan dua key ini di dalam tag
+  <dict> pada file: ios/Runner/Info.plist
+-->
+<key>NSPhotoLibraryUsageDescription</key>
+<string>Untuk memilih foto profil dari galeri</string>
+<key>NSCameraUsageDescription</key>
+<string>Untuk mengambil foto profil dengan kamera</string>

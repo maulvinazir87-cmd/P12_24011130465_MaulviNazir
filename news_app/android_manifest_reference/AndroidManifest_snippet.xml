@@ -1,0 +1,15 @@
+<!--
+  Tambahkan baris <uses-permission> ini tepat di bawah tag <manifest>,
+  SEBELUM tag <application>, di file:
+  android/app/src/main/AndroidManifest.xml
+
+  JANGAN menambahkan android.permission.CAMERA — image_picker memakai
+  aplikasi kamera bawaan sehingga izin CAMERA justru menyebabkan
+  SecurityException saat runtime.
+-->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:label="news_app"
+        ...

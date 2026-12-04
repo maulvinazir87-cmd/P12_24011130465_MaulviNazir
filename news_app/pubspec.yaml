@@ -1,0 +1,30 @@
+name: news_app
+description: "BAB 7 Integrasi REST API + BAB 8 Offline Cache dengan Hive"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.2.0
+  dio: ^5.4.0
+  flutter_riverpod: ^3.0.0
+  image_picker: ^1.0.0
+  # Latihan 8.3: offline cache
+  hive_ce: ^2.19.0
+  hive_ce_flutter: ^2.3.0
+  connectivity_plus: ^7.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  hive_ce_generator: ^1.9.0
+  build_runner: ^2.4.0
+
+flutter:
+  uses-material-design: true
